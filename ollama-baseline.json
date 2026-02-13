@@ -1,0 +1,195 @@
+{
+  "generated_at": "2026-02-12T14:59:15.374766",
+  "models": {
+    "granite3.1-moe:1b": {
+      "name": "granite3.1-moe:1b",
+      "digests": {
+        "model_digest": "3269ce3e31ea68da5ddb7926628b5bb1d25146d4f32424f35e748dd17e4013a0",
+        "model_size": 1422253082,
+        "config_digest": "sha256:e554c53b59a0cd72cc87a2df00470e5770b569a8fc005bba44f35a986999d623",
+        "config_size": 495,
+        "layers": [
+          {
+            "digest": "sha256:cd60b3e8bb445d4c05e0b0b99b1bb41e8bb77211b161e783c71931168131df80",
+            "size": 1422239776,
+            "mediaType": "application/vnd.ollama.image.model"
+          },
+          {
+            "digest": "sha256:f7b956e70ca3bbc879d4b9e612917050a76311e7c22de69d4e0fb5b816ebdbc2",
+            "size": 69,
+            "mediaType": "application/vnd.ollama.image.system"
+          },
+          {
+            "digest": "sha256:f76a906816c425b37efb5d80c11318445aee26b65a0de9da500fced261131f37",
+            "size": 1410,
+            "mediaType": "application/vnd.ollama.image.template"
+          },
+          {
+            "digest": "sha256:492069a62c2545ecde9f8cbc5c3d46adadaa3f95c0e1f68aea7ed2cca548484b",
+            "size": 11332,
+            "mediaType": "application/vnd.ollama.image.license"
+          }
+        ]
+      },
+      "api_details": {
+        "parameter_size": "1.3B",
+        "quantization_level": "Q8_0",
+        "family": "granitemoe",
+        "format": "gguf"
+      }
+    },
+    "llama3.2:latest": {
+      "name": "llama3.2:latest",
+      "digests": {
+        "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+        "model_size": 2019393189,
+        "config_digest": "sha256:34bb5ab01051a11372a91f95f3fbbc51173eed8e7f13ec395b9ae9b8bd0e242b",
+        "config_size": 561,
+        "layers": [
+          {
+            "digest": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+            "size": 2019377376,
+            "mediaType": "application/vnd.ollama.image.model"
+          },
+          {
+            "digest": "sha256:966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+            "size": 1429,
+            "mediaType": "application/vnd.ollama.image.template"
+          },
+          {
+            "digest": "sha256:fcc5a6bec9daf9b561a68827b67ab6088e1dba9d1fa2a50d7bbcc8384e0a265d",
+            "size": 7711,
+            "mediaType": "application/vnd.ollama.image.license"
+          },
+          {
+            "digest": "sha256:a70ff7e570d97baaf4e62ac6e6ad9975e04caa6d900d3742d37698494479e0cd",
+            "size": 6016,
+            "mediaType": "application/vnd.ollama.image.license"
+          },
+          {
+            "digest": "sha256:56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb",
+            "size": 96,
+            "mediaType": "application/vnd.ollama.image.params"
+          }
+        ]
+      },
+      "api_details": {
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "family": "llama",
+        "format": "gguf"
+      }
+    },
+    "gpt-oss:20b": {
+      "name": "gpt-oss:20b",
+      "digests": {
+        "model_digest": "17052f91a42e97930aa6e28a6c6c06a983e6a58dbb00434885a0cf5313e376f7",
+        "model_size": 13793441244,
+        "config_digest": "sha256:776beb3adb235076157cfea408b8ea2a2d25eae99d7f5da997f607f6b69fa0fa",
+        "config_size": 489,
+        "layers": [
+          {
+            "digest": "sha256:e7b273f9636059a689e3ddcab3716e4f65abe0143ac978e46673ad0e52d09efb",
+            "size": 13793422144,
+            "mediaType": "application/vnd.ollama.image.model"
+          },
+          {
+            "digest": "sha256:fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c",
+            "size": 7240,
+            "mediaType": "application/vnd.ollama.image.template"
+          },
+          {
+            "digest": "sha256:f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6",
+            "size": 11353,
+            "mediaType": "application/vnd.ollama.image.license"
+          },
+          {
+            "digest": "sha256:d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182",
+            "size": 18,
+            "mediaType": "application/vnd.ollama.image.params"
+          }
+        ]
+      },
+      "api_details": {
+        "parameter_size": "20.9B",
+        "quantization_level": "MXFP4",
+        "family": "gptoss",
+        "format": "gguf"
+      }
+    },
+    "llama3:8b": {
+      "name": "llama3:8b",
+      "digests": {
+        "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+        "model_size": 4661224676,
+        "config_digest": "sha256:3f8eb4da87fa7a3c9da615036b0dc418d31fef2a30b115ff33562588b32c691d",
+        "config_size": 485,
+        "layers": [
+          {
+            "digest": "sha256:6a0746a1ec1aef3e7ec53868f220ff6e389f6f8ef87a01d77c96807de94ca2aa",
+            "size": 4661211424,
+            "mediaType": "application/vnd.ollama.image.model"
+          },
+          {
+            "digest": "sha256:4fa551d4f938f68b8c1e6afa9d28befb70e3f33f75d0753248d530364aeea40f",
+            "size": 12403,
+            "mediaType": "application/vnd.ollama.image.license"
+          },
+          {
+            "digest": "sha256:8ab4849b038cf0abc5b1c9b8ee1443dca6b93a045c2272180d985126eb40bf6f",
+            "size": 254,
+            "mediaType": "application/vnd.ollama.image.template"
+          },
+          {
+            "digest": "sha256:577073ffcc6ce95b9981eacc77d1039568639e5638e83044994560d9ef82ce1b",
+            "size": 110,
+            "mediaType": "application/vnd.ollama.image.params"
+          }
+        ]
+      },
+      "api_details": {
+        "parameter_size": "8.0B",
+        "quantization_level": "Q4_0",
+        "family": "llama",
+        "format": "gguf"
+      }
+    },
+    "gemma3:4b": {
+      "name": "gemma3:4b",
+      "digests": {
+        "model_digest": "a2af6cc3eb7fa8be8504abaf9b04e88f17a119ec3f04a3addf55f92841195f5a",
+        "model_size": 3338801804,
+        "config_digest": "sha256:b6ae5839783f2ba248e65e4b960ab15f9c4b7118db285827dba6cba9754759e2",
+        "config_size": 489,
+        "layers": [
+          {
+            "digest": "sha256:aeda25e63ebd698fab8638ffb778e68bed908b960d39d0becc650fa981609d25",
+            "size": 3338792448,
+            "mediaType": "application/vnd.ollama.image.model"
+          },
+          {
+            "digest": "sha256:e0a42594d802e5d31cdc786deb4823edb8adff66094d49de8fffe976d753e348",
+            "size": 358,
+            "mediaType": "application/vnd.ollama.image.template"
+          },
+          {
+            "digest": "sha256:dd084c7d92a3c1c14cc09ae77153b903fd2024b64a100a0cc8ec9316063d2dbc",
+            "size": 8432,
+            "mediaType": "application/vnd.ollama.image.license"
+          },
+          {
+            "digest": "sha256:3116c52250752e00dd06b16382e952bd33c34fd79fc4fe3a5d2c77cf7de1b14b",
+            "size": 77,
+            "mediaType": "application/vnd.ollama.image.params"
+          }
+        ]
+      },
+      "api_details": {
+        "parameter_size": "4.3B",
+        "quantization_level": "Q4_K_M",
+        "family": "gemma3",
+        "format": "gguf"
+      }
+    }
+  }
+}
